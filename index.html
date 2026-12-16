@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Northstar ABAP · SAP ABAP &amp; S/4HANA Learning</title>
+    <meta name="description" content="Structured 6-month SAP ABAP developer curriculum covering Core ABAP, DDIC, Open SQL, ALV, ABAP OO, CDS View Entities, RAP, OData V4, and ABAP Cloud." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23000000'/%3E%3Cpath d='M32 10l6 16 16 6-16 6-6 16-6-16-16-6 16-6z' fill='%23E8602E'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script defer src="./app.js"></script>
+  </head>
+  <body>
+    <!-- Fixed Sheryians-style Glassmorphic Navbar -->
+    <header class="navbar">
+      <div class="container nav-inner">
+        <a href="#top" class="brand">
+          <svg width="30" height="30" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <rect width="64" height="64" rx="14" fill="#181210" stroke="#E8602E" stroke-width="2"/>
+            <path d="M32 14l5 13 13 5-13 5-5 13-5-13-13-5 13-5z" fill="#E8602E"/>
+          </svg>
+          <span class="brand-divider"></span>
+          <span class="brand-sub">
+            <span>Northstar</span>
+            <span>SAP ABAP</span>
+          </span>
+        </a>
+
+        <nav class="nav-pill" aria-label="Primary Navigation">
+          <a href="#top" class="active">Home</a>
+          <a href="#curriculum">Curriculum</a>
+          <a href="#projects">Projects</a>
+          <a href="#compare">Compare</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+
+        <div class="nav-right">
+          <span class="progress-chip" id="nav-progress-chip">0 / 40 lessons</span>
+          <a href="#curriculum" class="nav-call-pill">Start Track →</a>
+        </div>
+
+        <button type="button" class="mobile-btn" id="mobile-btn" aria-label="Toggle Menu">Menu</button>
+      </div>
+    </header>
+
+    <div class="mobile-drawer" id="mobile-drawer">
+      <a href="#top">Home</a>
+      <a href="#curriculum">Curriculum</a>
+      <a href="#projects">Projects</a>
+      <a href="#compare">Compare</a>
+      <a href="#faq">FAQ</a>
+    </div>
+
+    <main id="top">
+      <!-- Hero -->
+      <section class="hero">
+        <div class="container">
+          <div class="hero-top">
+            <p class="eyebrow-orange">LEARN. BUILD. DEPLOY ON S/4HANA.</p>
+            <h1>
+              Become The SAP ABAP Developer That
+              <span class="figma-box">
+                Companies<i class="tl"></i><i class="tr"></i><i class="bl"></i><i class="br"></i>
+              </span>
+              Want To Hire.
+            </h1>
+            <p class="hero-sub">
+              Master classic ABAP, Open SQL, DDIC, ABAP OO, CDS View Entities, RAP, OData V4, and ABAP Cloud in one structured 6-month workspace.
+            </p>
+            <a href="#curriculum" class="btn-ember">Start ABAP Journey →</a>
+          </div>
+
+          <!-- Hero Bento Showcase -->
+          <div class="hero-bento">
+            <div class="bento-left">
+              <div class="bento-stats-row">
+                <div class="bento-card">
+                  <div class="stat-num" id="hero-lesson-count">0 / 40</div>
+                  <div style="color:var(--text-muted);font-size:14px;">Hands-on ABAP lessons completed</div>
+                </div>
+                <div class="bento-card">
+                  <div class="stat-num">6 Months</div>
+                  <div style="color:var(--text-muted);font-size:14px;">From first DATA line to S/4HANA RAP</div>
+                </div>
+              </div>
+
+              <div class="bento-card bento-wide">
+                <h3>From classic ALV reports to modern S/4HANA RAP &amp; Fiori Elements apps.</h3>
+                <div style="display:flex;gap:10px;flex-wrap:wrap;">
+                  <span class="m-pill active" style="pointer-events:none;">Open SQL</span>
+                  <span class="m-pill" style="pointer-events:none;">CDS Views</span>
+                  <span class="m-pill" style="pointer-events:none;">SAP RAP</span>
+                  <span class="m-pill" style="pointer-events:none;">ABAP Cloud</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="bento-mint">
+              <span class="mint-pill">WEEK 01 · ACTIVE MODULE</span>
+              <div>
+                <h3 style="font-family:var(--font-display);font-size:24px;margin:0 0 8px;">What SAP, ERP, and S/4HANA solve</h3>
+                <p style="margin:0 0 16px;color:var(--text-soft);font-size:14.5px;">
+                  Describe SAP enterprise software architecture and see how shared ERP tables connect finance, procurement, and sales.
+                </p>
+                <pre class="code-snippet"><code>REPORT z_northstar_hello.
+DATA lv_name TYPE string VALUE 'ABAP Cloud'.
+WRITE: / 'Welcome to', lv_name.</code></pre>
+              </div>
+              <button type="button" class="btn-glass" id="open-m1-btn">Open Module 01 →</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Curriculum Grid (macOS Chrome Cards) -->
+      <section class="section" id="curriculum">
+        <div class="container">
+          <div class="sec-head">
+            <p class="sec-eyebrow">CURRICULUM</p>
+            <h2>Six months of focused ABAP engineering.</h2>
+          </div>
+
+          <div class="filter-row">
+            <button type="button" class="m-pill active" data-month="all">All 6 Months</button>
+            <button type="button" class="m-pill" data-month="1">Month 1 · Core</button>
+            <button type="button" class="m-pill" data-month="2">Month 2 · DDIC &amp; ALV</button>
+            <button type="button" class="m-pill" data-month="3">Month 3 · ABAP OO</button>
+            <button type="button" class="m-pill" data-month="4">Month 4 · CDS</button>
+            <button type="button" class="m-pill" data-month="5">Month 5 · RAP &amp; OData</button>
+            <button type="button" class="m-pill" data-month="6">Month 6 · Cloud &amp; Cert</button>
+          </div>
+
+          <div class="courses-grid" id="courses-grid"></div>
+        </div>
+      </section>
+
+      <!-- Warm Contrast Break: Portfolio Projects (#FFF3EF) -->
+      <section class="container" id="projects">
+        <div class="peach-section">
+          <div class="peach-head">
+            <div>
+              <p class="sec-eyebrow" style="color:#4b1e0e;">PORTFOLIO PROJECTS</p>
+              <h2>They Learned. They Built. They Shipped.</h2>
+            </div>
+            <a href="#curriculum" class="btn-ember">Explore Modules →</a>
+          </div>
+
+          <div class="projects-grid">
+            <article class="project-card">
+              <span class="project-pill">MILESTONE · MONTH 2</span>
+              <h3>Classic ABAP Order Monitor</h3>
+              <p>Build a practical sales and purchase order monitoring report using DDIC tables, tuned Open SQL joins, hashed internal tables, and interactive ALV events.</p>
+              <div class="tech-row">
+                <span>Open SQL</span>
+                <span>DDIC</span>
+                <span>Internal Tables</span>
+                <span>ALV</span>
+                <span>ABAP OO</span>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <span class="project-pill">MILESTONE · MONTHS 4-5</span>
+              <h3>Modern S/4HANA Request App</h3>
+              <p>Create an end-to-end transactional business app following Clean Core principles: CDS view entities, RAP behavior definitions, OData V4, and Fiori Elements.</p>
+              <div class="tech-row">
+                <span>CDS View Entities</span>
+                <span>RAP</span>
+                <span>OData V4</span>
+                <span>Fiori Elements</span>
+                <span>ABAP Cloud</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Comparison Section -->
+      <section class="section" id="compare">
+        <div class="container">
+          <div class="sec-head">
+            <p class="sec-eyebrow">COMPARISON</p>
+            <h2>What sets Northstar apart from random tutorials.</h2>
+          </div>
+
+          <div class="comp-wrap">
+            <div class="comp-col win">
+              <h3 style="color:var(--mint);">Northstar ABAP</h3>
+              <ul class="comp-list">
+                <li><span class="ic-ok">✓</span> Structured 6-month path across 40 practical lessons</li>
+                <li><span class="ic-ok">✓</span> Bridges classic SAP ECC reports with S/4HANA RAP &amp; ABAP Cloud</li>
+                <li><span class="ic-ok">✓</span> Monthly Boss Challenges &amp; two portfolio-grade SAP projects</li>
+                <li><span class="ic-ok">✓</span> Built-in English for SAP, certification drills &amp; interview prep</li>
+              </ul>
+            </div>
+
+            <div class="comp-col">
+              <h3 style="color:var(--text-muted);">Scattered Tutorials</h3>
+              <ul class="comp-list">
+                <li><span class="ic-no">✕</span> Disconnected syntax videos with no real enterprise workflow</li>
+                <li><span class="ic-no">✕</span> Outdated SE38 examples that ignore CDS and RAP</li>
+                <li><span class="ic-no">✕</span> No milestone projects or code review checkpoints</li>
+                <li><span class="ic-no">✕</span> Zero guidance on SAP certification or client communication</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="section" id="faq">
+        <div class="container">
+          <div class="sec-head">
+            <p class="sec-eyebrow">FAQS</p>
+            <h2>Common questions from ABAP learners.</h2>
+          </div>
+
+          <div class="faq-list">
+            <div class="faq-item">
+              <button type="button" class="faq-btn">
+                <span>Do I need prior SAP experience before starting Month 1?</span>
+                <span class="faq-ic">+</span>
+              </button>
+              <div class="faq-ans">No. Month 1 starts with how ERP and S/4HANA work, then builds up cleanly from basic data types and loops to DDIC and Open SQL.</div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-btn">
+                <span>Why learn both Classic ABAP and S/4HANA RAP?</span>
+                <span class="faq-ic">+</span>
+              </button>
+              <div class="faq-ans">Real SAP teams maintain classic ALV reports and BADIs while building new Clean Core apps on CDS, RAP, and OData V4. Knowing both makes you immediately useful.</div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-btn">
+                <span>How is my lesson progress saved?</span>
+                <span class="faq-ic">+</span>
+              </button>
+              <div class="faq-ans">Your completed lessons are stored locally in your browser so you can track progress across all 6 months without creating an account.</div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-btn">
+                <span>Does this prepare me for SAP ABAP Cloud certification?</span>
+                <span class="faq-ic">+</span>
+              </button>
+              <div class="faq-ans">Yes. Months 4 through 6 focus on CDS view entities, RAP behavior definitions, released APIs, abapGit, and certification practice scenarios.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bottom CTA -->
+      <section class="bottom-cta">
+        <div class="container">
+          <h2>
+            Transform Your SAP Career Into A Breakthrough With
+            <span class="figma-box">
+              Northstar<i class="tl"></i><i class="tr"></i><i class="bl"></i><i class="br"></i>
+            </span>
+          </h2>
+          <a href="#curriculum" class="btn-ember">Explore Curriculum →</a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Massive Outlined Watermark Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-mega" aria-hidden="true">NORTHSTAR</div>
+
+        <div class="footer-grid">
+          <div>
+            <div class="brand" style="margin-bottom:10px;">Northstar SAP ABAP</div>
+            <p style="margin:0;color:var(--text-muted);font-size:14px;max-width:300px;">
+              A calm, structured 6-month learning workspace for classic ABAP and modern S/4HANA RAP developers.
+            </p>
+          </div>
+
+          <div>
+            <h4>Learn</h4>
+            <ul>
+              <li><a href="#curriculum">6-Month Roadmap</a></li>
+              <li><a href="#projects">Portfolio Projects</a></li>
+              <li><a href="#compare">Why Northstar</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4>Core Stack</h4>
+            <ul>
+              <li><a href="#curriculum">DDIC &amp; Open SQL</a></li>
+              <li><a href="#curriculum">ABAP OO &amp; BADIs</a></li>
+              <li><a href="#curriculum">CDS, RAP &amp; OData V4</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4>Prepare</h4>
+            <ul>
+              <li><a href="#faq">Certification Guide</a></li>
+              <li><a href="#faq">Interview Practice</a></li>
+              <li><a href="#top">Back to top</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>Northstar ABAP · 6-Month SAP Developer Track</span>
+          <span>Built for Classic &amp; Clean Core ABAP</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Interactive Module & Lesson Explorer Modal -->
+    <div class="modal-backdrop" id="module-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-box">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:16px;">
+          <h3 id="modal-title" style="font-family:var(--font-display);font-size:22px;margin:0;">Module</h3>
+          <button type="button" id="modal-close" style="background:none;border:none;color:#fff;font-size:22px;">✕</button>
+        </div>
+        <div id="modal-body"></div>
+      </div>
+    </div>
+  </body>
+</html>
